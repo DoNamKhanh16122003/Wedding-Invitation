@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Vintage Wedding Card</title>
+<link rel="stylesheet" href="style.css" />
+<script src="script.js" defer></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Mea Culpa" />
+
+
+</head>
+<body>
+<div class="card" id="weddingCard" aria-label="Vintage wedding invitation card">
+  <!-- Card front doors -->
+  <div class="card-front">
+    <div class="door left"><img src="assets/Leftdoor.png" alt="Left door" class="door-image left-door" /></div>
+    <div class="door right"><img src="assets/Rightdoor.png" alt="Right door" class="door-image right-door" /></div>
+
+    <!-- Ribbon Container with ribbon elements -->
+
+    <!--<div class="ribbon-container" aria-hidden="true">   
+      <div class="ribbon">
+        <div class="ribbon-text"></div>
+      </div>
+    </div>-->
+
+    <button class="seal" id="sealBtn" aria-expanded="false" aria-controls="cardInner" aria-label="Open or close wedding card">
+      <span class="seal-emblem">BA</span>
+    </button>
+  </div>
+
+  <!-- Inner card content -->
+  <section class="card-inner" id="cardInner" tabindex="0" aria-hidden="true">
+    <h1>
+      Trân trọng kính mời
+    </h1>
+    <p class="dot">.............................................................</p>
+    <p class="invitation">
+        Tới dự buổi tiệc mừng Lễ Thành Hôn của chúng tôi
+    </p>
+    <h2 class="couple-names">
+      Phan Thế Bảo &amp; Nguyễn Hoàng Anh
+    </h2>
+    <p class="date-time">
+      <strong>Vào hồi:</strong> 3:00 PM<br />
+      <strong>15.08.2025</strong><br />
+      <strong>Địa điểm:</strong> Số nhà 52,Phố Tân Xa,Tổ 10 Xa La<br />
+      Hà Đông,Hà Nội
+    </p>
+    
+  </section>
+</div>
+</body>
+</html>
